@@ -12,7 +12,7 @@ const mono = JetBrains_Mono({
   subsets: ["latin"],
 });
 
-const description = `${profile.name} — Software Engineer and Full-Stack Developer with a MERN background and Agile delivery practice.`;
+const description = `${profile.name}. Software Engineer and Full-Stack Developer with a MERN background and Agile delivery practice.`;
 
 export const metadata = {
   metadataBase: new URL(profile.siteUrl),
