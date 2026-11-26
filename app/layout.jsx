@@ -33,8 +33,7 @@ export const metadata = {
     "Web Developer",
     "Agile",
     "Project Management",
-    "Waqar ul Hassan",
-  ],
+"Waqar Ul Hassan",  ],
   authors: [{ name: profile.name }],
   openGraph: {
     title: `${profile.name} | Software Engineer & Full-Stack Developer`,
