@@ -79,7 +79,7 @@ export default function Navigation() {
             WH
           </span>
           <span className="hidden text-sm sm:block">
-            <span className="font-semibold">Waqar</span> <span className="text-zinc-500">ul Hassan</span>
+            <span className="font-semibold">Waqar</span> <span className="text-zinc-500">Ul Hassan</span>
           </span>
         </Link>
 
