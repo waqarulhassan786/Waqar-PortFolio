@@ -63,25 +63,16 @@ export default function About() {
             </h3>
             <div className="mt-4 space-y-3 text-[15px] leading-relaxed text-zinc-400 sm:text-base">
               <p>
-                I'm a <span className="font-medium text-white">developer</span> with over{" "}
-                <span className="font-medium text-white">3 years</span> of hands-on experience delivering full-stack web
-                applications, now focused on project management as well as the build.
+                                                I'm a full-stack developer with over 3 years of hands-on experience delivering web applications end to end: frontend, backend, authentication, REST APIs, and MongoDB data.
               </p>
               <p>
-                I work across the <span className="font-medium text-white">frontend and backend</span>, so I get to build
-                what people see and the logic that makes it work — including authentication, REST APIs, and MongoDB
-                data.
+                                Most of my work uses React, Next.js, Node.js, and TypeScript. I take a client requirement, break it into clear tasks, and ship something the team can stand behind. I also work with AI tooling day to day (Cursor, Claude, and GitHub Copilot) to move faster on features and debugging while keeping full ownership of the code.
               </p>
               <p>
-                Most of my work uses <span className="font-medium text-white">React, Next.js, and Node.js</span>. I like
-                taking a client requirement, breaking it into tasks, and shipping something the team can stand behind.
+                                Alongside development, I offer video editing and AI video editing. See the Video Editing section below for services and samples.
               </p>
               <p>
-                I also build with AI tooling day to day —{" "}
-                <span className="font-medium text-white">Cursor</span>,{" "}
-                <span className="font-medium text-white">Claude</span>, and{" "}
-                <span className="font-medium text-white">GitHub Copilot</span> — to move faster on features, refactors,
-                and debugging while keeping full ownership of the code.
+                                I have also coordinated delivery on my projects: sprint planning, client communication, and progress reporting, so clients always know where things stand.
               </p>
             </div>
           </Reveal>
