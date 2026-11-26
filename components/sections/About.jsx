@@ -12,7 +12,7 @@ function ProfileCode() {
       {"  nickName: "}
       <span className="text-orange-400">'Waqar'</span>
       {",\n  fullName: "}
-      <span className="text-orange-400">'Waqar ul Hassan'</span>
+      <span className="text-orange-400">'Waqar Ul Hassan'</span>
       {",\n  role: "}
       <span className="text-orange-400">'Full-Stack Developer'</span>
       {",\n  location: "}
